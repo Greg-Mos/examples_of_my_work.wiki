@@ -3,7 +3,6 @@ Select and download a MODIS surface reflectance dataset from https://earthexplor
 ![Picture1](https://github.com/Greg-Mos/examples_of_my_work/blob/master/wiki_figures/modis_multispectral_hdf/Picture_1.png)
 
 ```python
->>> from mowi.data.modis_multispectral_hdf import ModisMultispectralHdf
 >>> import cartopy.crs as ccrs
 
 # read the hdf file
