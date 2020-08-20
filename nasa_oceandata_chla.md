@@ -1,5 +1,4 @@
 ```python
->>> from mowi.data.nasa_oceandata_chla import NasaOceandataChla
 >>> from datetime import datetime
 >>> import cartopy.crs as ccrs
 
@@ -18,7 +17,7 @@ Data variables:
 >>> chl.plot_time_average_with_cartopy()
 ```
 
-![Figure_1](uploads/d35e14304decd6ffe2bade585d12704a/Figure_1.png)
+
 
 ```python
 >>> chl2 = NasaOceandataChla.range_of_days_from_nasa_oceandata_opendap(end_date=datetime.today(), n_days=7, mission='MODISA', **NasaOceandataChla.swc_bounds)
