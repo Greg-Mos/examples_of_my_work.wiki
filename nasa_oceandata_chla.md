@@ -17,7 +17,7 @@ Data variables:
 >>> chl.plot_time_average_with_cartopy()
 ```
 
-
+![Figure1](https://github.com/Greg-Mos/examples_of_my_work/blob/master/wiki_figures/nasa_oceandata_chla/Figure_1.png)
 
 ```python
 >>> chl2 = NasaOceandataChla.range_of_days_from_nasa_oceandata_opendap(end_date=datetime.today(), n_days=7, mission='MODISA', **NasaOceandataChla.swc_bounds)
@@ -35,12 +35,12 @@ Data variables:
 >>> chl2.plot_time_average_with_cartopy()
 ```
 
-![Figure_2](uploads/3d471a5f42d9c513dd064e963d4e58ed/Figure_2.png)
+![Figure_2](https://github.com/Greg-Mos/examples_of_my_work/blob/master/wiki_figures/nasa_oceandata_chla/Figure_2.png)
 
 ```python
 # Change the projection of the plot - example April chlorophyll dataset
 chl_april.plot_time_average_with_cartopy(projection=ccrs.Orthographic(-3, 55), vmax_quantile=0.99)
 ```
 
-![Figure_3](uploads/b0abbce3847ce66de832efa7c2e02ae3/Figure_3.png)
+![Figure_3](https://github.com/Greg-Mos/examples_of_my_work/blob/master/wiki_figures/nasa_oceandata_chla/Figure_3.png)
 
