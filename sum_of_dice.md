@@ -38,7 +38,11 @@
 33  (6, 4)   10
 34  (6, 5)   11
 35  (6, 6)   12
+```
 
+![Fig1](https://github.com/Greg-Mos/examples_of_my_work/blob/master/wiki_figures/sum_of_dice/Figure_1.png)
+
+```python
 # get the probability of distribution of sums from rolling two ten-sided fair dice
 >>> probability_of_sums_from_rolling_dice(n_sides=10, n_dice=2)
         Roll  Sum
@@ -55,7 +59,10 @@
 99  (10, 10)   20
 
 [100 rows x 2 columns]
+```
+![Fig2](https://github.com/Greg-Mos/examples_of_my_work/blob/master/wiki_figures/sum_of_dice/Figure_2.png)
 
+```python
 # get the probability of distribution of sums from rolling three six-sided fair dice
 >>> probability_of_sums_from_rolling_dice(n_sides=6, n_dice=3)
 Roll  Sum
@@ -73,3 +80,4 @@ Roll  Sum
 
 [216 rows x 2 columns]
 ```
+![Fig3](https://github.com/Greg-Mos/examples_of_my_work/blob/master/wiki_figures/sum_of_dice/Figure_3.png)
