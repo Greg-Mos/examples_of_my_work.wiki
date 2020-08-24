@@ -4,3 +4,5 @@
 
 [sum_of_dice](https://github.com/Greg-Mos/examples_of_my_work/wiki/sum_of_dice)
 
+[running](https://github.com/Greg-Mos/examples_of_my_work/wiki/running)
+
