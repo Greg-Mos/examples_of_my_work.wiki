@@ -1,7 +1,7 @@
 ```R
 # download the latest NSPL dataset and unzip into a local directory
 ```
-![Figure1](wiki_figures/PostcodeGeocoder/Figure1.png)
+![Figure1](https://github.com/Greg-Mos/examples_of_my_work/blob/5411106497984092e33556753a1addf9e138c147/wiki_figures/PostcodeGeocoder/Figure1.png)
 
 ```R
 # (optional) move the file NSPL_{MON}_{YEAR}_UK.csv to your cwd
