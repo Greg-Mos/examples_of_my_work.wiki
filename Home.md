@@ -6,3 +6,5 @@
 
 [running](https://github.com/Greg-Mos/examples_of_my_work/wiki/running)
 
+[PostcodeGeocoder](https://github.com/Greg-Mos/examples_of_my_work/wiki/PostcodeGeocoder)
+
