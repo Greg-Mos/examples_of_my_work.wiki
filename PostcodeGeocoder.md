@@ -4,7 +4,7 @@
 ![Figure1](https://github.com/Greg-Mos/examples_of_my_work/blob/master/wiki_figures/PostcodeGeocoder/Figure_1.png)
 
 ```R
-# (Optional) move the file NSPL_{MON}_{YEAR}_UK.csv to your cwd
+# (optional) move the file NSPL_{MON}_{YEAR}_UK.csv to your cwd
 
 # create a new PostcodeGeocoder object
 post <- PostcodeGeocoder$new() # if the NSPL CSV is in your cwd
