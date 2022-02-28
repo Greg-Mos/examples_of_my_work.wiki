@@ -1,0 +1,16 @@
+```R
+# download the latest NSPL dataset and unzip into a local directory
+```
+![Figure1](https://github.com/Greg-Mos/examples_of_my_work/blob/master/wiki_figures/PostcodeGeocoder/Figure_1.png)
+
+```R
+# (Optional) move the file NSPL_{MON}_{YEAR}_UK.csv to your cwd
+
+# create a new PostcodeGeocoder object
+post <- PostcodeGeocoder$new() # if the NSPL CSV is in your cwd
+post <- PostcodeGeocoder$new("pathto/NSPL_{MON}_{YEAR}_UK.csv") # if the NSPL file is elsewhere
+# geocode address/postcode column
+results <- post$geocode_pcds("pathto/data_file.csv", "Addresses") # if you data is in a CSV
+results <- post$geocode_pcds(df, "postcodes") # if your data is in a dataframe/tibble
+results[,c("pcds", "oseast1m", "osnrth1m")] # the columns that are added to the original dataset
+```
