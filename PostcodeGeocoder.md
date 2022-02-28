@@ -9,6 +9,7 @@
 # create a new PostcodeGeocoder object
 post <- PostcodeGeocoder$new() # if the NSPL CSV is in your cwd
 post <- PostcodeGeocoder$new("pathto/NSPL_{MON}_{YEAR}_UK.csv") # if the NSPL file is elsewhere
+
 # geocode address/postcode column
 results <- post$geocode_pcds("pathto/data_file.csv", "Addresses") # if you data is in a CSV
 results <- post$geocode_pcds(df, "postcodes") # if your data is in a dataframe/tibble
