@@ -1,3 +1,5 @@
+[Latest version of the script](https://github.com/Greg-Mos/examples_of_my_work/blob/master/geospatial/postcode_geocoder/Postcode_geocoder_v2.R)
+
 ```R
 # download the latest NSPL dataset and unzip into a local directory
 ```
