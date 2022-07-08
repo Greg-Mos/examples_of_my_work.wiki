@@ -11,10 +11,12 @@
 # create a new PostcodeGeocoder object
 post <- PostcodeGeocoder$new() # if the NSPL CSV is in your cwd or if you want to select file interactively
 post <- PostcodeGeocoder$new("pathto/NSPL_{MON}_{YEAR}_UK.csv") # if the NSPL file is elsewhere
+post <- PostcodeGeocoder$new(add_nspl_cols = c("oseast1m", "osnrth1m", "ctry"))
 
 # geocode address/postcode column | Note: avoid using "pcds", "pcd", or "pcd2" as column names in your data file
 results <- post$geocode_pcds("Addresses", "pathto/data_file.csv") # if you data is in a CSV
 results <- post$geocode_pcds("postcodes", df) # if your data is in a dataframe/tibble
 results <- post$geocode_pcds("postcodes") # if you want to select file interactively
-results[,c("pcds", "lat", "long")] # the columns that are added to the original dataset
+
+results[,post$nspl_cols] # the columns that are added to the original dataset
 ```
